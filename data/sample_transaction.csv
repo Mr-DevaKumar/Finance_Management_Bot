@@ -1,0 +1,24 @@
+Date,Description,Amount,Category
+2023-01-01,Salary Deposit,5000.00,INCOME
+2023-01-02,Amazon Shopping,-120.50,SHOPPING
+2023-01-03,Starbucks Coffee,-5.75,DINING
+2023-01-04,Safeway Groceries,-85.20,GROCERY
+2023-01-05,Shell Gas Station,-45.30,TRANSPORT
+2023-01-06,Netflix Subscription,-14.99,ENTERTAINMENT
+2023-01-07,Whole Foods Market,-62.40,GROCERY
+2023-01-08,Olive Garden Restaurant,-75.60,DINING
+2023-01-09,AT&T Internet Bill,-79.99,UTILITIES
+2023-01-10,Target Shopping,-135.25,SHOPPING
+2023-01-15,CVS Pharmacy,-32.15,HEALTH
+2023-01-16,Uber Ride,-22.50,TRANSPORT
+2023-01-20,Spotify Subscription,-9.99,ENTERTAINMENT
+2023-01-25,ATM Withdrawal,-100.00,OTHER
+2023-01-28,Electric Company,-120.00,UTILITIES
+2023-02-01,Salary Deposit,5000.00,INCOME
+2023-02-03,Best Buy Electronics,-350.99,SHOPPING
+2023-02-05,Chevron Gas,-38.75,TRANSPORT
+2023-02-08,Trader Joe's,-68.30,GROCERY
+2023-02-12,Red Lobster,-92.45,DINING
+2023-02-18,Walmart Shopping,-87.60,SHOPPING
+2023-02-22,Doctor Visit Co-pay,-50.00,HEALTH
+2023-02-25,Water Bill,-65.00,UTILITIES
